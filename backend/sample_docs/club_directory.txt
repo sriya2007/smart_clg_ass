@@ -1,0 +1,47 @@
+STUDENT CLUBS AND ORGANIZATIONS
+
+1. CODING CLUB
+   - President: John Smith
+   - Members: 150+
+   - Meetings: Every Tuesday, 5 PM, Room 301
+   - Activities: Hackathons, Coding Competitions, Workshops
+   - Membership: Free
+   - Contact: coding.club@campus.edu
+
+2. CULTURAL CLUB
+   - President: Maria Garcia
+   - Members: 80+
+   - Meetings: Every Wednesday, 6 PM, Auditorium
+   - Activities: Dance, Music, Drama, Cultural Exchange
+   - Membership: $10/semester
+   - Contact: culture@campus.edu
+
+3. DEBATE CLUB
+   - President: Alex Johnson
+   - Members: 60+
+   - Meetings: Every Thursday, 4 PM, Room 205
+   - Activities: Debates, Discussions, Public Speaking
+   - Membership: Free
+   - Contact: debate@campus.edu
+
+4. ENTREPRENEURSHIP CLUB
+   - President: Sarah Lee
+   - Members: 100+
+   - Meetings: Bi-weekly, Fridays 5 PM
+   - Activities: Startup Ideas, Business Pitch Events
+   - Membership: Free
+   - Contact: startup@campus.edu
+
+5. ENVIRONMENTAL CLUB
+   - President: Mike Wilson
+   - Members: 70+
+   - Meetings: Every Monday, 4 PM
+   - Activities: Campus Cleanup, Green Initiatives
+   - Membership: Free
+   - Contact: green@campus.edu
+
+HOW TO JOIN:
+1. Attend club meeting
+2. Fill membership form
+3. Pay any applicable fee
+4. Get ID card from club president
